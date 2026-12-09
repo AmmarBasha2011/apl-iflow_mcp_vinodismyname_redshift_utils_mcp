@@ -1,20 +1,20 @@
 {
-  "name": "iflow_mcp_vinodismyname_redshift_utils_mcp",
-  "package": "iflow-mcp_vinodismyname_redshift-utils-mcp",
-  "version": "1.0.0",
-  "title": "مكتبة iflow_mcp_vinodismyname_redshift_utils_mcp — مكتبة redshift_utils_mcp للغة APL للغة APL",
-  "description": "مكتبة redshift_utils_mcp للغة APL. كلمات عربية للغة APL تلف حزمة redshift_utils_mcp.",
-  "entry": "iflow_mcp_vinodismyname_redshift_utils_mcp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iflow-mcp_vinodismyname_redshift-utils-mcp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iflow_mcp_vinodismyname_redshift_utils_mcp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iflow_mcp_vinodismyname_redshift_utils_mcp"
+ "name": "iflow_mcp_vinodismyname_redshift_utils_mcp",
+ "package": "iflow-mcp_vinodismyname_redshift-utils-mcp",
+ "version": "1.0.0",
+ "title": "مكتبة iflow_mcp_vinodismyname_redshift_utils_mcp للغة APL",
+ "description": "مكتبة redshift_utils_mcp للغة APL. كلمات عربية للغة APL تلف حزمة redshift_utils_mcp.",
+ "entry": "iflow_mcp_vinodismyname_redshift_utils_mcp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iflow-mcp_vinodismyname_redshift-utils-mcp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iflow_mcp_vinodismyname_redshift_utils_mcp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iflow_mcp_vinodismyname_redshift_utils_mcp"
 }
