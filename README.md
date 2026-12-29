@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة iflow_mcp_vinodismyname_redshift_utils_mcp للغة APL
 
 مكتبة redshift_utils_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `redshift_utils_mcp`.
